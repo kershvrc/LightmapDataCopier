@@ -2,7 +2,7 @@
     "name":  "KershVRC.LightmapDataCopier.Editor",
     "rootNamespace":  "KershVRC.LightmapDataCopier.Editor",
     "references":  [
-
+                       "Unity.TextMeshPro"
                    ],
     "includePlatforms":  [
                              "Editor"
