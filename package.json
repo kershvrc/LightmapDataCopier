@@ -1,0 +1,12 @@
+{
+  "name": "com.kershvrc.lightmapdatacopier",
+  "displayName": "Lightmap Data Copier",
+  "version": "0.0.1",
+  "unity": "2022.3",
+  "description": "Lightmap Data Copier editor utility for Unity.",
+  "url": "https://github.com/kershvrc/LightmapDataCopier/releases/download/0.0.1/com.kershvrc.lightmapdatacopier-0.0.1.zip",
+  "author": {
+    "name": "kershvrc",
+    "url": "https://github.com/kershvrc"
+  }
+}
