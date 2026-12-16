@@ -16,7 +16,7 @@ namespace KershTools.Editor
         private SerializedObject so;
         private Vector2 scroll;
 
-        [MenuItem("Tools/Kersh/Lightmap Data Copier")]
+        [MenuItem("Tools/KershVRC/Lightmap Data Copier")]
         public static void ShowWindow()
         {
             var w = GetWindow<LightmapDataCopierWindow>("Lightmap Copier");
