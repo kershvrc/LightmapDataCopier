@@ -1,12 +1,15 @@
 {
     "name":  "com.kershvrc.lightmapdatacopier",
-    "displayName":  "Lightmap Data Copier",
-    "version":  "0.0.4",
+    "displayName":  "LightmapDataCopier",
+    "version":  "0.0.1",
     "unity":  "2022.3",
-    "description":  "Lightmap Data Copier editor utility for Unity.",
-    "url":  "https://github.com/kershvrc/LightmapDataCopier/releases/download/0.0.4/com.kershvrc.lightmapdatacopier-0.0.4.zip",
+    "description":  "LightmapDataCopier tool for VRChat.",
+    "url":  "https://github.com/kershvrc/LightmapDataCopier/releases/download/0.0.1/com.kershvrc.lightmapdatacopier-0.0.1.zip",
     "author":  {
                    "name":  "kershvrc",
                    "url":  "https://github.com/kershvrc"
-               }
+               },
+    "vpmDependencies":  {
+                            "com.vrchat.worlds":  "\u003e=3.5.0"
+                        }
 }
